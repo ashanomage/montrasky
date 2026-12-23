@@ -224,9 +224,10 @@ The Pages copy needs its own star set, because `/data` is served from the same o
 - **Fork tests against the live router on an anvil fork:** 19 of 19 checks passed, covering pool buy, pool sell, redeem and sell, redeem in kind, mint with held tokens, basket swap, both arbitrage directions, `quoteOutside`, and the invariant that the router holds zero HYPE and zero tokens after every call.
 - **Interface flows on forks and a local copy of the chain:** pool buy, mint buy, gift, pool sell, redeem, redeem in kind, mint with held tokens, swap and arbitrage, with no console errors. A pushed-pool arbitrage quoted +0.268 HYPE and executed +0.293 HYPE.
 - **Live checks:** the site and API respond with the current star set, wallet lookups, bubble maps, x-rays and the composites feed.
+- **On-chain:** SextantRouter is live on Elysium and has handled real on-chain transactions.
 - **Speed:** wallet panels open in about 0.5 seconds on the live host; a composite deep link was measured at about 2.1 seconds on a first visit.
 
-Before using real funds: SextantRouter is unaudited and has not yet been tested with real money, a real browser wallet extension, a real phone wallet, or a mint while the prices inside move fast. WalletConnect is implemented but not enabled on the live site until a dedicated Reown project ID is configured. Start small.
+The contracts are unaudited. Start small.
 
 ## Contract addresses (all public)
 
@@ -269,7 +270,6 @@ src/
 contracts/
   src/SextantRouter.sol    the router
   fork/fork.mjs            anvil fork test suite
-  lib/forge-std/           vendored Foundry standard library (MIT / Apache 2.0)
   foundry.toml
 server/
   lib.mjs                  RPC, API and SQLite helpers
@@ -304,7 +304,6 @@ Read the full note in [docs/DATA.md](docs/DATA.md).
 
 - Montra name, logo, brand assets, token data and public API belong to Montra. Token and asset logos belong to their owners.
 - Fonts: Instrument Serif, Inter and JetBrains Mono, under the SIL Open Font License; licence files are in `public/fonts`.
-- `contracts/lib/forge-std` is the Foundry standard library (MIT / Apache 2.0).
 - Built with three.js, React, d3-force, viem, Vite, Solidity and Foundry.
 - The films "Find Your Star" and the composites cut are release assets for this project.
 

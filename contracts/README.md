@@ -35,7 +35,7 @@ Montra's public registry is at `0xF1E2FA75422F889e565F3142bdbf60B28dce2aa7`. The
 
 ## Build and test
 
-Foundry is required. `lib/forge-std` is vendored so the project is self-contained.
+Foundry is required. The router is self-contained and has no library dependencies.
 
 ```bash
 cd contracts
@@ -62,5 +62,5 @@ The script creates a fresh throwaway key, stubs Elysium's `0x64` block-number pr
 
 - Fork tests against the live router passed 19 of 19 checks on 19 December 2026.
 - The same flows were run through the real interface on a fork with a test wallet: pool buy, mint buy, pool sell, redeem and sell, redeem in kind, mint with held tokens, swap into MEGACAP and arbitrage. No console errors.
+- SextantRouter is live on Elysium and has handled real on-chain transactions.
 - The contracts are not audited. Use small amounts first.
-- The router was not tested with a real wallet extension, real phone wallet or real funds at the time of writing.

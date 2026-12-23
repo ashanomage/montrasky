@@ -14,6 +14,7 @@ scripts/deploy-vps.sh
 Thumbs.db
 contracts/out/
 contracts/cache/
+contracts/lib/
 contracts/broadcast/
 *.db
 *.db-*
