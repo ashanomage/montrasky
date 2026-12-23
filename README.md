@@ -167,6 +167,8 @@ Full contract notes, build steps and fork tests are in [contracts/README.md](con
 - Solidity 0.8.28 with Foundry for the router and its fork tests
 - Cloudflare Pages configuration for static hosting (`wrangler.jsonc`, `functions/api/img.ts`)
 
+The app and API are TypeScript first; `contracts/src/SextantRouter.sol` is the only Solidity file in the repository.
+
 ## Run it locally
 
 ```bash
