@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#030303" />
+    <title>Montra Sky: every Montra holder is a star</title>
+    <meta name="description" content="An on-chain map of Montra. Every wallet holding a Montra token is a star. Find yours, trace any wallet, and see which holders are linked by transfers." />
+    <meta property="og:title" content="Montra Sky" />
+    <meta property="og:description" content="Every Montra holder is a star. Find yours, trace any wallet, and map who is linked to whom." />
+    <meta property="og:image" content="https://montrasky.online/og.png" />
+    <meta property="og:url" content="https://montrasky.online/" />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href="https://montrasky.online/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/montra-mark.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/InstrumentSerif-Regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/JetBrainsMono.woff2" as="font" type="font/woff2" crossorigin />
+    <script>
+      // ask for the star map before the app's code has arrived
+      window.__sky = fetch("/data/latest.json").then(function (r) { return r.json(); }).then(function (o) { return fetch("/data/" + o.ver + "/meta.json").then(function (r) { return r.json(); }).then(function (m) { return { ver: o.ver, meta: m }; }); }).catch(function () { return null; });
+      // and for the composite the link opens, for the same reason
+      var c = /[?&]c=(0x[0-9a-fA-F]{40})(&|$)/.exec(location.search);
+      if (c) window.__comp = { a: c[1].toLowerCase(), p: fetch("https://api.montramarkets.xyz/api/composites/" + c[1].toLowerCase()).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }) };
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Montra Sky needs JavaScript and WebGL to draw the sky.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

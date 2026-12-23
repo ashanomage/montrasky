@@ -1,0 +1,10 @@
+# Third-party assets and notices
+
+The MIT licence in [LICENSE](LICENSE) covers the source code of Montra Sky and the Sextant router. The following assets are not covered by it:
+
+- The Montra name, logo, brand assets, token names, logos, descriptions and public API belong to Montra and their owners.
+- Token and asset logos in `public/logos` come from Montra's composites site and token launch images. They remain the property of their owners and are used only to identify the assets shown.
+- Fonts in `public/fonts`: Instrument Serif, Inter and JetBrains Mono, under the SIL Open Font License. The licence files are in `public/fonts`.
+- `contracts/lib/forge-std` is the Foundry standard library, Copyright (c) 2022 Foundry Contributors, dual licensed under the MIT and Apache 2.0 licences. Its `LICENSE-MIT` and `LICENSE-APACHE` files are kept beside the library.
+- On-chain data, wallet addresses, token balances and transactions shown in the app and in screenshots are public Elysium data.
+- The films "Find Your Star" and the composites clip are promotional assets for this project.
