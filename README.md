@@ -8,7 +8,7 @@
 
 [Live site](https://montrasky.online/) &nbsp;·&nbsp; [Source](https://github.com/ashanomage/montrasky) &nbsp;·&nbsp; [Release v1.0.0](https://github.com/ashanomage/montrasky/releases/tag/v1.0.0) &nbsp;·&nbsp; [Montra Composites Competition entry](#montra-composites-competition)
 
-![Montra Sky](https://raw.githubusercontent.com/ashanomage/montrasky/main/docs/screens/01-intro.jpg)
+![Montra Sky](https://cdn.jsdelivr.net/gh/ashanomage/montrasky@d600af23ffbe2bb708753c110dbb37173d50fc07/docs/screens/01-intro.jpg)
 
 ## What it is
 
@@ -28,7 +28,7 @@ This repository is the entry for the **Montra Composites Competition** (December
 - **The entry.** Sextant inside Montra Sky shows how far each composite has drifted, prices the full loop on chain every 30 seconds after fees and gas, and lets any wallet take it in one transaction. If the gap closes first, the transaction cancels itself and the visitor loses only gas.
 - **The edge.** Only Montra Sky can x-ray who really holds each token inside a basket, because the answer comes from its own index of every Elysium transfer. And it is not only for arbitrage: the same panel is the simplest way to buy, sell, swap, gift or inspect any Montra composite.
 
-![459 arbitrages. Three bots.](https://raw.githubusercontent.com/ashanomage/montrasky/main/docs/screens/15-arbitrage-bots.jpg)
+![459 arbitrages. Three bots.](https://cdn.jsdelivr.net/gh/ashanomage/montrasky@d600af23ffbe2bb708753c110dbb37173d50fc07/docs/screens/15-arbitrage-bots.jpg)
 
 ## Composites, with Sextant
 
@@ -53,7 +53,7 @@ How the quotes stay honest: pool buys and sells come from the Uniswap v4 `V4Quot
 
 ## The sky
 
-![The sky](https://raw.githubusercontent.com/ashanomage/montrasky/main/docs/screens/02-sky.jpg)
+![The sky](https://cdn.jsdelivr.net/gh/ashanomage/montrasky@d600af23ffbe2bb708753c110dbb37173d50fc07/docs/screens/02-sky.jpg)
 
 - **A star for every holder.** About 1.44 million wallets on four arm spirals ordered by launch time, with MONTRA in the core inside a burn core that flares on buybacks. Star size and colour follow the value held; the richest carry diffraction spikes.
 - **Wallet panel.** Overview, Trades & P/L, Trace and Wallets like it. See value held, realized P/L, first seen, tokens held, launches created, launch-window buys, holdings, the wallet's first source of tokens, wallets linked by transfers, wallets it set up, and similar wallets ranked by shared holdings. Draw a 1600x900 star card on the device to download or share.
@@ -68,39 +68,39 @@ How the quotes stay honest: pool buys and sells come from the Uniswap v4 `V4Quot
 
 | Composites in orbit | Buy a composite |
 | --- | --- |
-| ![Composites in orbit](https://raw.githubusercontent.com/ashanomage/montrasky/main/docs/screens/03-composites.jpg) | ![Buy tab](https://raw.githubusercontent.com/ashanomage/montrasky/main/docs/screens/04-composite-buy.jpg) |
+| ![Composites in orbit](https://cdn.jsdelivr.net/gh/ashanomage/montrasky@d600af23ffbe2bb708753c110dbb37173d50fc07/docs/screens/03-composites.jpg) | ![Buy tab](https://cdn.jsdelivr.net/gh/ashanomage/montrasky@d600af23ffbe2bb708753c110dbb37173d50fc07/docs/screens/04-composite-buy.jpg) |
 
 | Routes, cost and price limit | Arbitrage watch |
 | --- | --- |
-| ![Routes and price limit](https://raw.githubusercontent.com/ashanomage/montrasky/main/docs/screens/05-composite-routes.jpg) | ![Arbitrage watch](https://raw.githubusercontent.com/ashanomage/montrasky/main/docs/screens/06-arbitrage.jpg) |
+| ![Routes and price limit](https://cdn.jsdelivr.net/gh/ashanomage/montrasky@d600af23ffbe2bb708753c110dbb37173d50fc07/docs/screens/05-composite-routes.jpg) | ![Arbitrage watch](https://cdn.jsdelivr.net/gh/ashanomage/montrasky@d600af23ffbe2bb708753c110dbb37173d50fc07/docs/screens/06-arbitrage.jpg) |
 
-![Inside a basket](https://raw.githubusercontent.com/ashanomage/montrasky/main/docs/screens/07-inside.jpg)
+![Inside a basket](https://cdn.jsdelivr.net/gh/ashanomage/montrasky@d600af23ffbe2bb708753c110dbb37173d50fc07/docs/screens/07-inside.jpg)
 
 | A wallet's star | Trades and P/L |
 | --- | --- |
-| ![Wallet overview](https://raw.githubusercontent.com/ashanomage/montrasky/main/docs/screens/08-wallet.jpg) | ![Wallet trades and P/L](https://raw.githubusercontent.com/ashanomage/montrasky/main/docs/screens/09-wallet-pnl.jpg) |
+| ![Wallet overview](https://cdn.jsdelivr.net/gh/ashanomage/montrasky@d600af23ffbe2bb708753c110dbb37173d50fc07/docs/screens/08-wallet.jpg) | ![Wallet trades and P/L](https://cdn.jsdelivr.net/gh/ashanomage/montrasky@d600af23ffbe2bb708753c110dbb37173d50fc07/docs/screens/09-wallet-pnl.jpg) |
 
 | Bubble map: 170 linked wallets in one cluster | Observatory: whale radar |
 | --- | --- |
-| ![Bubble map](https://raw.githubusercontent.com/ashanomage/montrasky/main/docs/screens/16-bubble-holders.jpg) | ![Whale radar](https://raw.githubusercontent.com/ashanomage/montrasky/main/docs/screens/17-whale-radar.jpg) |
+| ![Bubble map](https://cdn.jsdelivr.net/gh/ashanomage/montrasky@d600af23ffbe2bb708753c110dbb37173d50fc07/docs/screens/16-bubble-holders.jpg) | ![Whale radar](https://cdn.jsdelivr.net/gh/ashanomage/montrasky@d600af23ffbe2bb708753c110dbb37173d50fc07/docs/screens/17-whale-radar.jpg) |
 
 | Observatory: holder overlap | Time-lapse |
 | --- | --- |
-| ![Holder overlap](https://raw.githubusercontent.com/ashanomage/montrasky/main/docs/screens/18-holder-overlap.jpg) | ![Time-lapse](https://raw.githubusercontent.com/ashanomage/montrasky/main/docs/screens/19-timelapse.jpg) |
+| ![Holder overlap](https://cdn.jsdelivr.net/gh/ashanomage/montrasky@d600af23ffbe2bb708753c110dbb37173d50fc07/docs/screens/18-holder-overlap.jpg) | ![Time-lapse](https://cdn.jsdelivr.net/gh/ashanomage/montrasky@d600af23ffbe2bb708753c110dbb37173d50fc07/docs/screens/19-timelapse.jpg) |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ashanomage/montrasky/main/docs/screens/13-phone.jpg" width="270" alt="Composites on a phone">
+  <img src="https://cdn.jsdelivr.net/gh/ashanomage/montrasky@d600af23ffbe2bb708753c110dbb37173d50fc07/docs/screens/13-phone.jpg" width="270" alt="Composites on a phone">
   &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/ashanomage/montrasky/main/docs/screens/14-phone-intro.jpg" width="270" alt="Montra Sky on a phone">
+  <img src="https://cdn.jsdelivr.net/gh/ashanomage/montrasky@d600af23ffbe2bb708753c110dbb37173d50fc07/docs/screens/14-phone-intro.jpg" width="270" alt="Montra Sky on a phone">
 </p>
 
 All screenshots are live captures from [montrasky.online](https://montrasky.online).
 
 ## The film
 
-<p align="center"><img src="https://raw.githubusercontent.com/ashanomage/montrasky/main/docs/screens/film-poster.jpg" width="560" alt="Find Your Star poster"></p>
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/ashanomage/montrasky@d600af23ffbe2bb708753c110dbb37173d50fc07/docs/screens/film-poster.jpg" width="560" alt="Find Your Star poster"></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/ashanomage/montrasky/main/docs/screens/film-preview.gif" width="460" alt="Find Your Star film preview"></p>
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/ashanomage/montrasky@d600af23ffbe2bb708753c110dbb37173d50fc07/docs/screens/film-preview.gif" width="460" alt="Find Your Star film preview"></p>
 
 <p align="center"><a href="https://github.com/ashanomage/montrasky/releases/download/v1.0.0/montra-sky-find-your-star-1080p.mp4"><b>Watch Find Your Star, 2 minutes 4 seconds, 1080p, MP4 (91 MB)</b></a></p>
 
@@ -111,7 +111,7 @@ A 2 minute 4 second explainer made with the project's own WebGL renderer on real
 - [montra-sky-find-your-star-phone.mp4](https://github.com/ashanomage/montrasky/releases/download/v1.0.0/montra-sky-find-your-star-phone.mp4) (26 MB, 9:16 phone cut)
 - [montra-sky-composites-42s.mp4](https://github.com/ashanomage/montrasky/releases/download/v1.0.0/montra-sky-composites-42s.mp4) (15 MB, 42 second composites cut)
 
-<p align="center"><img src="https://raw.githubusercontent.com/ashanomage/montrasky/main/docs/screens/composites-preview.gif" width="460" alt="Sextant composites film preview"></p>
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/ashanomage/montrasky@d600af23ffbe2bb708753c110dbb37173d50fc07/docs/screens/composites-preview.gif" width="460" alt="Sextant composites film preview"></p>
 
 <p align="center"><a href="https://github.com/ashanomage/montrasky/releases/download/v1.0.0/montra-sky-composites-42s.mp4">Watch the 42 second composites cut</a></p>
 
@@ -310,7 +310,7 @@ Read the full note in [docs/DATA.md](docs/DATA.md).
 
 The code is MIT licensed. Montra brand assets, token logos, on-chain data and the films are not; see [NOTICE](NOTICE).
 
-<img src="https://raw.githubusercontent.com/ashanomage/montrasky/main/docs/author.jpg" width="56" height="56" alt="@ash_anomage">
+<img src="https://cdn.jsdelivr.net/gh/ashanomage/montrasky@d600af23ffbe2bb708753c110dbb37173d50fc07/docs/author.jpg" width="56" height="56" alt="@ash_anomage">
 
 Built by [@ash_anomage](https://x.com/ash_anomage) for Montra.
 
