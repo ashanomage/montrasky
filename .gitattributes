@@ -1,0 +1,2 @@
+# Vendored Foundry standard library: keep it out of GitHub's language statistics
+contracts/lib/forge-std/** linguist-vendored
